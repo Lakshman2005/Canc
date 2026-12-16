@@ -1,0 +1,100 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{section.1}\protected@file@percent }
+\citation{ref1,ref2}
+\citation{ref3,ref4}
+\citation{ref5,ref6}
+\citation{ref7}
+\citation{ref8}
+\citation{ref9}
+\citation{ref10}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces System Micro-Architecture and Client-Server Interaction Flow. Multi-modal raw files are transmitted via REST endpoints, processed on the CUDA backend, and returned with base64 spatial visual overlays and coordinate genomic impact weights.}}{2}{figure.1}\protected@file@percent }
+\newlabel{fig:sys_arch}{{1}{2}{System Micro-Architecture and Client-Server Interaction Flow. Multi-modal raw files are transmitted via REST endpoints, processed on the CUDA backend, and returned with base64 spatial visual overlays and coordinate genomic impact weights}{figure.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {II}Literature Survey}{2}{section.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}Single-Modality Bottlenecks and CNN Limitations}{2}{subsection.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Shallow vs. Intermediate Fusion Strategies}{2}{subsection.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-C}}Generative Imputation and Clinical Missingness}{2}{subsection.2.3}\protected@file@percent }
+\citation{ref11,ref12}
+\citation{ref13}
+\citation{ref14}
+\citation{ref15}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-D}}Transparency and Quantitative XAI Validation}{3}{subsection.2.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {III}Methodology}{3}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Dataset Description and Cohort Engineering}{3}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}System Flowchart and Sequential Pipeline}{3}{subsection.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-C}}Encoder Architectures and Dimensional Alignment}{3}{subsection.3.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Flowchart of Sequential Computational Processing including the quantitative XAI evaluation stage. After generating explanations, the pipeline computes IoU, Dice, Sparsity, and AOPC metrics against pathologist annotations to verify explanation fidelity.}}{4}{figure.2}\protected@file@percent }
+\newlabel{fig:flowchart}{{2}{4}{Flowchart of Sequential Computational Processing including the quantitative XAI evaluation stage. After generating explanations, the pipeline computes IoU, Dice, Sparsity, and AOPC metrics against pathologist annotations to verify explanation fidelity}{figure.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-D}}Cross-Attention Fusion Module}{4}{subsection.3.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Algorithmic Formulation of the Conditional Generative Imputation Loop. The code iterates through epochs computing real and fake discriminator scores to stabilize the conditional generators via Nash equilibrium optimization.}}{4}{figure.3}\protected@file@percent }
+\newlabel{fig:algo}{{3}{4}{Algorithmic Formulation of the Conditional Generative Imputation Loop. The code iterates through epochs computing real and fake discriminator scores to stabilize the conditional generators via Nash equilibrium optimization}{figure.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-E}}Adversarial Imputation Loop (cGAN)}{4}{subsection.3.5}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Algorithm F.1: Grad-CAM++ Implementation for TCGA Histopathology WSI Tiles and Radiology CT Slices. Step 7 produces the binary mask $\hat  {M}$ compared against pathologist annotations (WSI) or radiologist nodule masks (CT) to yield IoU and DSC scores. Step 10 removes hooks to prevent memory leaks during repeated FastAPI inference calls.}}{5}{figure.4}\protected@file@percent }
+\newlabel{fig:algo_gradcam}{{4}{5}{Algorithm F.1: Grad-CAM++ Implementation for TCGA Histopathology WSI Tiles and Radiology CT Slices. Step 7 produces the binary mask $\hat {M}$ compared against pathologist annotations (WSI) or radiologist nodule masks (CT) to yield IoU and DSC scores. Step 10 removes hooks to prevent memory leaks during repeated FastAPI inference calls}{figure.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-F}}Explainability Engine: Grad-CAM++ and KernelSHAP}{5}{subsection.3.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-F}1}Grad-CAM++ Implementation Details}{5}{subsubsection.3.6.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Algorithm F.2: KernelSHAP Genomic Attribution over Real TCGA FPKM-UQ Vectors. Step 4 uses mean-baseline imputation from real TCGA background profiles (not zero-imputation) to avoid distribution shift. Step 8 handles the NumPy float32 $\to $ JSON serialization required by FastAPI. Steps 9--12 compute the Sparsity Index and AOPC Faithfulness.}}{5}{figure.5}\protected@file@percent }
+\newlabel{fig:algo_shap}{{5}{5}{Algorithm F.2: KernelSHAP Genomic Attribution over Real TCGA FPKM-UQ Vectors. Step 4 uses mean-baseline imputation from real TCGA background profiles (not zero-imputation) to avoid distribution shift. Step 8 handles the NumPy float32 $\to $ JSON serialization required by FastAPI. Steps 9--12 compute the Sparsity Index and AOPC Faithfulness}{figure.5}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-F}2}KernelSHAP Implementation Details}{5}{subsubsection.3.6.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-F}3}Integrated Gradients for Cross-Modal Attribution}{5}{subsubsection.3.6.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Algorithm F.3: Integrated Gradients procedure applied across both visual and genomic modalities.}}{6}{figure.6}\protected@file@percent }
+\newlabel{fig:algo_ig}{{6}{6}{Algorithm F.3: Integrated Gradients procedure applied across both visual and genomic modalities}{figure.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-G}}Quantitative XAI Evaluation Submodule}{6}{subsection.3.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-G}1}Intersection over Union and Dice Similarity}{6}{subsubsection.3.7.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-G}2}Feature Attribution Sparsity Index}{6}{subsubsection.3.7.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-G}3}Saliency Faithfulness via AOPC}{6}{subsubsection.3.7.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Loss Convergence Trends over 50 Training Epochs. The primary classifier loss exhibits stable minimization. Concurrently, the cGAN generator and discriminator losses converge cleanly to Nash equilibrium near the 0.69 threshold by epoch 30.}}{6}{figure.7}\protected@file@percent }
+\newlabel{fig:loss_plots}{{7}{6}{Loss Convergence Trends over 50 Training Epochs. The primary classifier loss exhibits stable minimization. Concurrently, the cGAN generator and discriminator losses converge cleanly to Nash equilibrium near the 0.69 threshold by epoch 30}{figure.7}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-G}4}Pointing Game Accuracy}{6}{subsubsection.3.7.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-G}5}Completeness Score}{6}{subsubsection.3.7.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Performance Analysis}{6}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Training Loss Dynamics and Adversarial Convergence}{6}{subsection.4.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Comparative Diagnostic Performance Overview}}{7}{table.1}\protected@file@percent }
+\newlabel{tab:performance_data}{{I}{7}{Comparative Diagnostic Performance Overview}{table.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Comparison of diagnostic F1-Score and AUC across individual streams, traditional late fusion, bilinear feature alignment, and the developed cross-attention fusion architecture.}}{7}{figure.8}\protected@file@percent }
+\newlabel{fig:bar_chart}{{8}{7}{Comparison of diagnostic F1-Score and AUC across individual streams, traditional late fusion, bilinear feature alignment, and the developed cross-attention fusion architecture}{figure.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Ablation Studies and Comparative Diagnostic Efficacy}{7}{subsection.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Multi-Model Fusion Architecture Comparisons}{7}{subsection.4.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Per-Class Evaluation on Real TCGA-LUAD/LUSC Cohort (152 Test Patients)}}{7}{table.2}\protected@file@percent }
+\newlabel{tab:per_class_results_impl}{{II}{7}{Per-Class Evaluation on Real TCGA-LUAD/LUSC Cohort (152 Test Patients)}{table.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Quantitative XAI Spatial Localization: Histopathology (TCGA WSI Tiles)}}{7}{table.3}\protected@file@percent }
+\newlabel{tab:xai_comparison}{{III}{7}{Quantitative XAI Spatial Localization: Histopathology (TCGA WSI Tiles)}{table.3}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces Quantitative XAI Spatial Localization: Radiology CT (TCGA-Linked CT Scans)}}{7}{table.4}\protected@file@percent }
+\newlabel{tab:xai_radiology_impl}{{IV}{7}{Quantitative XAI Spatial Localization: Radiology CT (TCGA-Linked CT Scans)}{table.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-D}}Per-Class Evaluation and Diagnostic Robustness}{7}{subsection.4.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-E}}Quantitative XAI Evaluation Results}{7}{subsection.4.5}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {V}{\ignorespaces Integrated Gradients Completeness Score ($E_{comp}$) by Diagnostic Class}}{8}{table.5}\protected@file@percent }
+\newlabel{tab:completeness_impl}{{V}{8}{Integrated Gradients Completeness Score ($E_{comp}$) by Diagnostic Class}{table.5}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {VI}{\ignorespaces AOPC Faithfulness Scores by Class (Real TCGA Test Cohort)}}{8}{table.6}\protected@file@percent }
+\newlabel{tab:aopc}{{VI}{8}{AOPC Faithfulness Scores by Class (Real TCGA Test Cohort)}{table.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Comparative XAI Spatial Localization Performance. IoU and Dice scores computed by comparing binarized explanation heatmaps against expert pathologist annotations. Grad-CAM++ achieves the highest spatial fidelity with IoU 0.74 and Dice 0.81.}}{8}{figure.9}\protected@file@percent }
+\newlabel{fig:xai_bar}{{9}{8}{Comparative XAI Spatial Localization Performance. IoU and Dice scores computed by comparing binarized explanation heatmaps against expert pathologist annotations. Grad-CAM++ achieves the highest spatial fidelity with IoU 0.74 and Dice 0.81}{figure.9}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {VII}{\ignorespaces XAI Ablation: Impact of Design Choices on Explanation Quality}}{8}{table.7}\protected@file@percent }
+\newlabel{tab:xai_ablation}{{VII}{8}{XAI Ablation: Impact of Design Choices on Explanation Quality}{table.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-F}}XAI Pipeline Ablation Study}{8}{subsection.4.6}\protected@file@percent }
+\bibcite{ref1}{1}
+\bibcite{ref2}{2}
+\bibcite{ref3}{3}
+\bibcite{ref4}{4}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-G}}Explainability Validation Logs and Clinical Alignment}{9}{subsection.4.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {V}Conclusion}{9}{section.5}\protected@file@percent }
+\newlabel{sec:conclusion}{{V}{9}{Conclusion}{section.5}{}}
+\@writefile{toc}{\contentsline {section}{References}{9}{section*.1}\protected@file@percent }
+\bibcite{ref5}{5}
+\bibcite{ref6}{6}
+\bibcite{ref7}{7}
+\bibcite{ref8}{8}
+\bibcite{ref9}{9}
+\bibcite{ref10}{10}
+\bibcite{ref11}{11}
+\bibcite{ref12}{12}
+\bibcite{ref13}{13}
+\bibcite{ref14}{14}
+\bibcite{ref15}{15}
+\bibcite{ref16}{16}
+\bibcite{ref17}{17}
+\bibcite{ref18}{18}
+\bibcite{ref19}{19}
+\gdef \@abspage@last{10}

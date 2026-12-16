@@ -1,0 +1,12 @@
+﻿node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+__MACOSX/
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*.local

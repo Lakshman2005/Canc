@@ -1,0 +1,257 @@
+.analysis-page {
+  padding-top: 120px;
+  min-height: 100vh;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.analysis-steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 4rem;
+}
+
+.step-indicator {
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  color: var(--text-muted);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.step-indicator.active {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 4px 15px rgba(26, 35, 126, 0.2);
+}
+
+.step-line {
+  width: 50px;
+  height: 2px;
+  background: var(--glass-border);
+}
+
+.upload-container {
+  display: flex;
+  justify-content: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.upload-card {
+  width: 100%;
+  padding: 3rem;
+  border-radius: 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.icon-wrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.icon-wrapper.histology { background: var(--primary); }
+.icon-wrapper.genomic { background: var(--secondary); }
+
+.file-input-label {
+  width: 100%;
+  padding: 1.5rem;
+  border: 2px dashed var(--primary-light);
+  border-radius: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.file-input-label:hover {
+  background: rgba(26, 35, 126, 0.05);
+}
+
+.file-input-label input {
+  display: none;
+}
+
+.btn-group {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+}
+
+.btn-group button {
+  flex: 1;
+}
+
+.review-list {
+  text-align: left;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.02);
+  padding: 1.5rem;
+  border-radius: 15px;
+  margin: 1rem 0;
+}
+
+.review-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+}
+
+.review-icon {
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.processing-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(26, 35, 126, 0.95);
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+.dna-spinner {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+.base {
+  width: 10px;
+  height: 60px;
+  background: var(--secondary-light);
+  border-radius: 10px;
+  animation: dna-bounce 1s infinite ease-in-out;
+}
+
+.pair-2 { animation-delay: 0.2s; }
+.pair-3 { animation-delay: 0.4s; }
+
+.training-progress-bar {
+  width: 100%;
+  max-width: 400px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  margin: 1.5rem 0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--secondary);
+  transition: width 0.3s ease;
+}
+
+.sub-msg {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-top: 1rem;
+}
+
+/* Dataset Explorer */
+.dataset-explorer {
+  margin-top: 5rem;
+  padding: 3rem;
+  border-radius: 30px;
+}
+
+.explorer-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  color: var(--primary);
+}
+
+.dataset-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.dataset-item {
+  background: rgba(255, 255, 255, 0.5);
+  padding: 1.5rem;
+  border-radius: 15px;
+  border: 1px solid var(--glass-border);
+  text-align: center;
+}
+
+.cat-name {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.cat-count {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.explorer-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  background: rgba(0, 0, 0, 0.03);
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+@keyframes dna-bounce {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(2); }
+}

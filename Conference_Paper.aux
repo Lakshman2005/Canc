@@ -1,0 +1,111 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{ref1,ref2}
+\citation{ref3,ref4}
+\citation{ref5,ref6}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{section.1}\protected@file@percent }
+\citation{ref7,ref8}
+\citation{ref9}
+\citation{ref10}
+\citation{ref11}
+\citation{ref12,ref13}
+\citation{ref14,ref15}
+\citation{ref16}
+\citation{ref17}
+\citation{ref18,ref19}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Conceptual Overview of the Multimodal Diagnostic Architecture. Three distinct clinical data streams converge into a unified cross-attention node, enabling dynamic feature recalibration across modalities before producing the final diagnostic output.}}{2}{figure.1}\protected@file@percent }
+\newlabel{fig:concept1}{{1}{2}{Conceptual Overview of the Multimodal Diagnostic Architecture. Three distinct clinical data streams converge into a unified cross-attention node, enabling dynamic feature recalibration across modalities before producing the final diagnostic output}{figure.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {II}Literature Survey}{2}{section.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}Evolution of Single-Modality Diagnostics}{2}{subsection.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Transition to Multimodal Fusion Strategies}{2}{subsection.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-C}}Addressing Missing Clinical Data}{2}{subsection.2.3}\protected@file@percent }
+\citation{ref20}
+\citation{ref20}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-D}}The Imperative for Explainable and Quantitatively Validated AI}{3}{subsection.2.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {III}Methodology}{3}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-A}}Dataset Description and Cohort Engineering}{3}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-B}}Hybrid Architecture and Fusion Algorithm}{3}{subsection.3.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces System Flowchart depicting the sequential transformation pipeline. Raw heterogeneous inputs undergo hybrid feature extraction, dynamic attention-based fusion, adversarial reconstruction (if necessary), final classification, and rigorous interpretability validation.}}{4}{figure.2}\protected@file@percent }
+\newlabel{fig:flowchart}{{2}{4}{System Flowchart depicting the sequential transformation pipeline. Raw heterogeneous inputs undergo hybrid feature extraction, dynamic attention-based fusion, adversarial reconstruction (if necessary), final classification, and rigorous interpretability validation}{figure.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-C}}Adversarial Missing Modality Reconstruction}{4}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-D}}Explainability Engine: Grad-CAM++ and SHAP}{4}{subsection.3.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-D}1}Grad-CAM++ for Spatial Localization}{4}{subsubsection.3.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-D}2}SHAP for Genomic Feature Attribution}{4}{subsubsection.3.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-D}3}Integrated Gradients for Cross-Modal Attribution}{4}{subsubsection.3.4.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Algorithm F.1: Complete Grad-CAM++ Spatial Explanation Procedure applied to both histopathology slides and radiology CT slices. Steps 2--4 compute pixel-level and channel-level weights using second and third-order gradients. The binary mask $\hat  {M}$ is used for downstream IoU and Dice evaluation against pathologist annotations.}}{5}{figure.3}\protected@file@percent }
+\newlabel{fig:algo_gradcam}{{3}{5}{Algorithm F.1: Complete Grad-CAM++ Spatial Explanation Procedure applied to both histopathology slides and radiology CT slices. Steps 2--4 compute pixel-level and channel-level weights using second and third-order gradients. The binary mask $\hat {M}$ is used for downstream IoU and Dice evaluation against pathologist annotations}{figure.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Algorithm F.2: Complete KernelSHAP Genomic Attribution Procedure. Steps 3--5 evaluate coalitions using real TCGA background profiles as baselines. Steps 7--12 compute the Sparsity Index and AOPC Faithfulness score, providing full quantitative XAI validation for the genomic modality.}}{5}{figure.4}\protected@file@percent }
+\newlabel{fig:algo_shap}{{4}{5}{Algorithm F.2: Complete KernelSHAP Genomic Attribution Procedure. Steps 3--5 evaluate coalitions using real TCGA background profiles as baselines. Steps 7--12 compute the Sparsity Index and AOPC Faithfulness score, providing full quantitative XAI validation for the genomic modality}{figure.4}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Algorithm F.3: Integrated Gradients procedure applied across both visual and genomic modalities. The path integral of gradients is approximated using a Riemann sum over $m=50$ steps.}}{5}{figure.5}\protected@file@percent }
+\newlabel{fig:algo_ig}{{5}{5}{Algorithm F.3: Integrated Gradients procedure applied across both visual and genomic modalities. The path integral of gradients is approximated using a Riemann sum over $m=50$ steps}{figure.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {III-E}}Quantitative XAI Evaluation Metrics}{5}{subsection.3.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}1}Intersection over Union (IoU)}{5}{subsubsection.3.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}2}Dice Similarity Coefficient (DSC)}{5}{subsubsection.3.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}3}Feature Attribution Sparsity Index}{6}{subsubsection.3.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}4}Saliency Map Faithfulness (AOPC)}{6}{subsubsection.3.5.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}5}Pointing Game Accuracy}{6}{subsubsection.3.5.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}6}Completeness Score}{6}{subsubsection.3.5.6}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Dynamic convergence plot detailing the progressive minimization of the primary multi-class classifier loss alongside the stabilization of the adversarial networks. The cGAN components cleanly converge toward the Nash equilibrium near the 0.69 boundary by epoch 30.}}{6}{figure.6}\protected@file@percent }
+\newlabel{fig:loss}{{6}{6}{Dynamic convergence plot detailing the progressive minimization of the primary multi-class classifier loss alongside the stabilization of the adversarial networks. The cGAN components cleanly converge toward the Nash equilibrium near the 0.69 boundary by epoch 30}{figure.6}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {III-E}7}Visual Interpretation Quality Summary}{6}{subsubsection.3.5.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Performance Analysis}{6}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-A}}Training Dynamics and Adversarial Convergence}{6}{subsection.4.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Comparative Diagnostic Performance Overview}}{7}{table.1}\protected@file@percent }
+\newlabel{tab:results}{{I}{7}{Comparative Diagnostic Performance Overview}{table.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Comparison of diagnostic F1-Score and AUC across individual streams, traditional late fusion, bilinear feature alignment, and the cross-attention fusion architecture.}}{7}{figure.7}\protected@file@percent }
+\newlabel{fig:bar_chart}{{7}{7}{Comparison of diagnostic F1-Score and AUC across individual streams, traditional late fusion, bilinear feature alignment, and the cross-attention fusion architecture}{figure.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-B}}Comparative Diagnostic Efficacy}{7}{subsection.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-C}}Multi-Model Fusion Architecture Comparisons}{7}{subsection.4.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Per-Class Evaluation on Real TCGA-LUAD/LUSC Cohort (152 Test Patients)}}{7}{table.2}\protected@file@percent }
+\newlabel{tab:per_class_results}{{II}{7}{Per-Class Evaluation on Real TCGA-LUAD/LUSC Cohort (152 Test Patients)}{table.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Quantitative XAI Comparison: Histopathology Spatial Localization (TCGA WSI Tiles)}}{7}{table.3}\protected@file@percent }
+\newlabel{tab:xai_comparison}{{III}{7}{Quantitative XAI Comparison: Histopathology Spatial Localization (TCGA WSI Tiles)}{table.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-D}}Per-Class Evaluation}{7}{subsection.4.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-E}}Quantitative XAI Evaluation Results}{7}{subsection.4.5}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces Quantitative XAI Comparison: Radiology CT Activation Maps (TCGA-Linked CT Scans)}}{8}{table.4}\protected@file@percent }
+\newlabel{tab:xai_radiology}{{IV}{8}{Quantitative XAI Comparison: Radiology CT Activation Maps (TCGA-Linked CT Scans)}{table.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {V}{\ignorespaces Integrated Gradients Completeness Score ($E_{comp}$) by Diagnostic Class}}{8}{table.5}\protected@file@percent }
+\newlabel{tab:completeness}{{V}{8}{Integrated Gradients Completeness Score ($E_{comp}$) by Diagnostic Class}{table.5}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {VI}{\ignorespaces AOPC Faithfulness Scores by Diagnostic Class (Real TCGA Test Cohort)}}{8}{table.6}\protected@file@percent }
+\newlabel{tab:aopc}{{VI}{8}{AOPC Faithfulness Scores by Diagnostic Class (Real TCGA Test Cohort)}{table.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Comparative XAI Spatial Localization Performance. IoU and Dice scores are computed by comparing binarized explanation heatmaps against expert pathologist tumor boundary annotations. Grad-CAM++ achieves the highest spatial fidelity with IoU of 0.74 and Dice of 0.81.}}{8}{figure.8}\protected@file@percent }
+\newlabel{fig:xai_bar}{{8}{8}{Comparative XAI Spatial Localization Performance. IoU and Dice scores are computed by comparing binarized explanation heatmaps against expert pathologist tumor boundary annotations. Grad-CAM++ achieves the highest spatial fidelity with IoU of 0.74 and Dice of 0.81}{figure.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-F}}Ablation Study on XAI Components}{8}{subsection.4.6}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {VII}{\ignorespaces XAI Pipeline Ablation: Impact on Explanation Quality}}{9}{table.7}\protected@file@percent }
+\newlabel{tab:xai_ablation}{{VII}{9}{XAI Pipeline Ablation: Impact on Explanation Quality}{table.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IV-G}}Explainability Interpretation and Clinical Alignment}{9}{subsection.4.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {V}Discussion}{9}{section.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}Cross-Attention Fusion vs. Alternative Strategies}{9}{subsection.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-B}}Clinical Value of Quantitative XAI Validation}{9}{subsection.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}Limitations and Future Directions}{9}{subsection.5.3}\protected@file@percent }
+\bibcite{ref1}{1}
+\bibcite{ref2}{2}
+\bibcite{ref3}{3}
+\bibcite{ref4}{4}
+\bibcite{ref5}{5}
+\bibcite{ref6}{6}
+\bibcite{ref7}{7}
+\bibcite{ref8}{8}
+\bibcite{ref9}{9}
+\bibcite{ref10}{10}
+\bibcite{ref11}{11}
+\bibcite{ref12}{12}
+\bibcite{ref13}{13}
+\bibcite{ref14}{14}
+\bibcite{ref15}{15}
+\bibcite{ref16}{16}
+\bibcite{ref17}{17}
+\bibcite{ref18}{18}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Conclusion}{10}{section.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{References}{10}{section*.1}\protected@file@percent }
+\bibcite{ref19}{19}
+\bibcite{ref20}{20}
+\bibcite{ref21}{21}
+\bibcite{ref22}{22}
+\bibcite{ref23}{23}
+\bibcite{ref24}{24}
+\bibcite{ref25}{25}
+\bibcite{ref26}{26}
+\gdef \@abspage@last{11}
